@@ -4,5 +4,5 @@ Welcome to the project-python wiki!<br />
 ## [Feature List](./feature-list)
 List of features needed for the minimum viable product, MVP
 
-## [Database Schema](./Database Schema)
+## [Database Schema](./database-schema)
 
