@@ -41,5 +41,14 @@
 <br />
 
 # Projects
-abc
+| column name  | data type   | details            |
+|--------------|-------------|--------------------|
+| id           | integer     | not null, pk       |
+| userId       | integer     | not null, fk(User) |
+| title        | string(100) | not null           |
+| description  | string(255) | not null           |
+| dependencies | text        | not null           |
+| mediaURL     | string(255) |                    |
+| createdAt    | datetime    | not null           |
+| updatedAt    | datetime    | not null           |
 
