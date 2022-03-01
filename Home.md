@@ -5,4 +5,6 @@ Welcome to the project-python wiki!<br />
 List of features needed for the minimum viable product, MVP
 
 ## [Database Schema](./database-schema)
+Schema of the PostgresQL database
 
+## 
