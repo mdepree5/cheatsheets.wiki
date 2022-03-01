@@ -27,8 +27,8 @@ As a logged in user, I want to log out via an easy to find log out button on the
 # Cheatsheets
 ### Create, edit, delete cheatsheet
 As a logged in user I will be able to create cheatsheets on the main page.
-* I will then be able to edit or delete my own cheatsheet
-* I will be able to see others cheatsheets, but cannot edit or delete those
+* I will then be able to edit or delete my own cheatsheet.
+* I will be able to see others cheatsheets, but cannot edit or delete theirs.
 
 * Guest users have access to View functions for cheatsheets
      * guest cannot edit/delete any cheatsheets
@@ -39,14 +39,14 @@ As a logged in user I will be able to create cheatsheets on the main page.
 As a logged in user I will be able to post comments on my own, and others cheatsheets
 * I will only be able to edit and delete my own comments, no one else's
 
-* Guest users have access to view comments, but will not be allowed to post their own
+* Guest users can view cheatsheet comments, but will not be allowed to post their own
 <br />
 
 # Media
 ### Create, edit, delete media for cheatsheets
-* As a logged in user I will be able to upload images, or videos with specific steps on a cheatsheet
-      * Guest users have access to View functions for media
+As a logged in user I will be able to upload images, or videos to aid in showing specific steps on a cheatsheet, as well as a main image for the cheatsheet
+* Guest users have access to view these images
 <br />
 
 # Search 
-* All users have access to the search function to View searched cheatsheets by keyword
+* Logged in and guest users have the ability to search for specific cheatsheets by keyword
