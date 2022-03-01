@@ -3,7 +3,7 @@
 
 
 # Projects
-* * Logged in users have access to Create/View/Edit/Delete functions for Projects
+* Logged in users have access to Create/View/Edit/Delete functions for Projects
 
 
 # Comments
@@ -13,4 +13,4 @@
 * Logged in users have access to Create/View/Edit/Delete functions for media
 
 # Search 
-* Users have access to search function to view a searched project
+* Users have access to the search function to view a searched projects
