@@ -37,4 +37,4 @@ As a logged in user I will be able to see other users cheatsheets, and also crea
 * Guest users have access to View functions for media
 
 # Search 
-* All users have access to the search function to View searched projects
+* All users have access to the search function to View searched cheatsheets
