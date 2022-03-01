@@ -5,6 +5,7 @@ As an unregistered and unauthorized user, I want to be able to sign up for the w
      * I would like to be able to enter my email, username, and password.
      * I would like the website to log me in upon successful completion of the sign-up form.
 <br />
+
 ### Log in
 As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
 * When I'm on the /login page:
@@ -14,9 +15,11 @@ As a registered and unauthorized user, I want to be able to log in to the websit
      * I would like the website to inform me of the validations I failed to pass, and repopulate 
      the form with my valid entries (except my password).
 <br />
+
 ### Demo user
 On the log-in page, a demo user will be able to click a button to gain access to the site and access all of the features.
 <br />
+
 ### Log out
 As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
 * While on any page of the site:
