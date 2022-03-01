@@ -29,7 +29,14 @@
 <br />
 
 # Steps
-123
+| column name | data type   | details                |
+|-------------|-------------|------------------------|
+| id          | integer     | not null, pk           |
+| projectId   | integer     | not null, fk(Projects) |
+| content     | text        | not null               |
+| mediaURL    | string(255) | not null               |
+| createdAt   | datetime    | not null               |
+| updatedAt   | datetime    | not null               |
 
 <br />
 
