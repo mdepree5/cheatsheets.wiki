@@ -24,8 +24,10 @@ As a logged in user, I want to log out via an easy to find log out button on the
 
 
 # Cheatsheets
-As a logged in user I will be able to see other users cheatsheets, and also create, edit and delete my own
-* Guest users have access to View functions for Projects
+As a logged in user I will be able to see other users cheatsheets, 
+     * also as a user I also can create, edit and delete my own cheatsheets
+* Guest users have access to View functions for cheatsheets
+     * guest cannot edit/delete any cheatsheets
 
 
 # Comments
