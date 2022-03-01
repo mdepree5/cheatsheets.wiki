@@ -4,13 +4,16 @@
 
 # Projects
 * Logged in users have access to Create/View/Edit/Delete functions for Projects
+* Guest users have access to View functions for Projects
 
 
 # Comments
 * Logged in users have access to Create/View/Edit/Delete functions for Comments
+* Guest users have access to View functions for Comments
 
 # Media
 * Logged in users have access to Create/View/Edit/Delete functions for media
+* Guest users have access to View functions for media
 
 # Search 
-* Users have access to the search function to View a searched projects
+* All users have access to the search function to View searched projects
