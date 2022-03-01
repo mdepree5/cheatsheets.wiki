@@ -2,7 +2,7 @@
 * Logged in users have access to the following actions:
 
 
-# Projects
+# cheatsheets
 * Logged in users have access to Create/View/Edit/Delete functions for Projects
 * Guest users have access to View functions for Projects
 
