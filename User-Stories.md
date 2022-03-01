@@ -13,4 +13,4 @@
 * Logged in users have access to Create/View/Edit/Delete functions for media
 
 # Search 
-* Users have access to the search function to view a searched projects
+* Users have access to the search function to View a searched projects
