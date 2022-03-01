@@ -23,8 +23,8 @@ As a logged in user, I want to log out via an easy to find log out button on the
      * I can log out of my account and be redirected to a home page.
 
 
-# cheatsheets
-* Logged in users have access to Create/View/Edit/Delete functions for Projects
+# Cheatsheets
+As a logged in user I will be able to see other users cheatsheets, and also create, edit and delete my own
 * Guest users have access to View functions for Projects
 
 
