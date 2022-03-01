@@ -17,7 +17,14 @@
 <br />
 
 # Comments
-xyz
+| column name | data type | details                |
+|-------------|-----------|------------------------|
+| id          | integer   | not null, pk           |
+| writerId    | integer   | not null, fk(User)     |
+| projectId   | integer   | not null, fk(Projects) |
+| content     | text      | not null               |
+| createdAt   | datetime  | not null               |
+| updatedAt   | datetime  | not null               |
 
 <br />
 
