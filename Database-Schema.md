@@ -3,6 +3,7 @@
 
 <img src="https://raw.githubusercontent.com/wiki/mdepree5/cheatsheets/images/cheatsheets-db.png" width="600" height="550">
 <br />
+
 # Users
 | column name    | data type     | details          |
 |----------------|---------------|------------------|
