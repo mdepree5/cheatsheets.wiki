@@ -1,5 +1,5 @@
 Welcome to the project-python wiki!<br />
-### A spinoff of [instructables.com](https://www.instructables.com/) but it is called 'cheatsheets', for aA OPEN.<br />
+### A spinoff of [instructables.com](https://www.instructables.com/) but it is called 'cheatsheets', for developers.<br />
 [[images/incog-no-bg.png]]
 
 ## [Database Schema](./database-schema)
