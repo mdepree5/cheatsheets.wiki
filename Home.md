@@ -16,3 +16,6 @@ API routes that return JSON and that will be used by the frontend routes for acc
 
 ## [Frontend Routes](./frontend-routes)
 Routes that return an HTML page that the user can interact with
+
+## [Wire Frame](./wireframe)
+Wireframe of the clone website Cheatsheets
