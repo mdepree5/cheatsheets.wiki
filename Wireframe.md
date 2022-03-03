@@ -1,9 +1,9 @@
 Wire frame download
 [cheatsheets.pdf](https://github.com/mdepree5/cheatsheets/files/8180138/cheatsheets.pdf)
 
-## landing page
+## Alt landing page
+<img width="478" alt="alt-splash-page" src="https://user-images.githubusercontent.com/2349101/156672651-4fb80054-f054-41ff-a6ed-0fcc7a5ec742.png">
 
-<img width="378" height="600" alt="lp" src="https://user-images.githubusercontent.com/2349101/156648545-817b4f11-57c2-4533-b221-9f83bf5ddc80.png">
 
 ## Sign up
 
