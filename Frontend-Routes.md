@@ -22,7 +22,7 @@ This is the landing page, which displays <<< cards for each category with a hype
 ## `/cheatsheets`
 User clicked on a card and is taken to the cheatsheet detail of that particular one they clicked on. If they are the owner of the cheatsheet post they will see an edit and a delete button to that logged in user.
  * `GET /cheatsheets/:id`
- * `POST api/cheatsheets/:id
+ * `POST api/cheatsheets/:id`
  * `PUT api/cheatsheet/:id`
  * `DELETE api/cheatsheet/:id`
 <br />
