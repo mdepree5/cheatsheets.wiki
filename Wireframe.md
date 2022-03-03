@@ -6,17 +6,19 @@ Wire frame download
 
 
 ## Sign up
+<img width="443" alt="signup" src="https://user-images.githubusercontent.com/2349101/156672778-0db05601-4164-4d17-b110-279197cf348a.png">
 
-<img width="392" alt="signup" src="https://user-images.githubusercontent.com/2349101/156648683-31341989-7f64-48c2-bd0b-6c09babd082b.png">
 
 ## Log in
 
-<img width="375" alt="login" src="https://user-images.githubusercontent.com/2349101/156648898-62ee6838-6975-477b-a008-bcde1a52b8cb.png">
+<img width="447" alt="login" src="https://user-images.githubusercontent.com/2349101/156672833-7f7ec6f2-d6a6-42d0-b05b-90b6e0885b56.png">
+
 
 
 ## Logged in Page as User
 
-<img width="388" alt="loggedinPage" src="https://user-images.githubusercontent.com/2349101/156648945-c2e0f5f6-2025-4809-8413-96777bc70737.png">
+
+<img width="388" alt="loggedinPage" src="https://user-images.githubusercontent.com/2349101/156672843-a8fd37d2-f4aa-4bd9-a36a-6d5f216addef.png">
 
 
 
