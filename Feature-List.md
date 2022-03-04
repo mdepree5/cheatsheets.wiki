@@ -8,7 +8,7 @@
 
 ## 3. Projects
 * Logged in users can create, edit, delete new projects
-* [WYSIWYG Editor Docs](https://draftjs.org/docs/api-reference-content-block) for cheatsheets.
+* [WYSIWYG Editor Docs](https://draftjs.org/docs/api-reference-content-block) for cheatsheets - draft.js
 
 ## 4. Comments
 * Logged in users can add comments to a project, and edit and delete comments that they uploaded themselves
