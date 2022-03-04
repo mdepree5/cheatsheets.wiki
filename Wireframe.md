@@ -21,6 +21,12 @@ Wire frame download
 
 <img width="388" alt="loggedinPage" src="https://user-images.githubusercontent.com/2349101/156672843-a8fd37d2-f4aa-4bd9-a36a-6d5f216addef.png">
 
+## cheatsheet form v1
+<img width="444" alt="cheatsheet-form" src="https://user-images.githubusercontent.com/2349101/156813242-809b9654-2807-4157-a21e-bc471eb24499.png">
+
+
+## Specs
+<img width="468" alt="specs" src="https://user-images.githubusercontent.com/2349101/156813283-4856ab8a-cf14-425a-8b62-cedb4c231edc.png">
 
 
 
